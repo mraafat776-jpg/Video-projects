@@ -1,0 +1,13 @@
+{
+  "name": "video-projects",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion preview",
+    "render": "remotion render"
+  },
+  "devDependencies": {
+    "remotion": "latest",
+    "@remotion/cli": "latest"
+  }
+}
